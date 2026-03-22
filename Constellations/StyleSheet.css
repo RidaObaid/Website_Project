@@ -1,0 +1,137 @@
+/* Main header container */
+#header {
+    background-color: #002E6D; /* Deep Pantone-style blue */
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 5px solid #0057A0; /* Lighter NCS-style blue */
+}
+
+/* Header title */
+#header h1 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 2.5em;
+    margin: 0;
+    letter-spacing: 2px;
+    text-shadow: 1px 1px 2px #001a3a;
+}
+
+/* Container for all links */
+#links {
+    float: left;
+    width: 200px; /* or adjust as needed */
+    background-color: #E6F0FA; /* Soft, light blue to contrast with header */
+    padding: 15px;
+    border-right: 3px solid #0057A0; /* NCS blue accent border */
+    min-height: 100vh; /* Extend height to full viewport for side nav */
+    box-sizing: border-box;
+}
+
+/* Style for anchor tags inside links */
+#links a {
+    display: block;
+    margin-bottom: 10px;
+    padding: 10px 15px;
+    background-color: #0057A0; /* NCS blue */
+    color: white;
+    text-decoration: none;
+    border: 2px solid #003D73; /* Slightly darker for border */
+    border-radius: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Hover effect for links */
+#links a:hover {
+    background-color: #003D73;
+    transform: scale(1.05);
+}
+
+#footer {
+    clear: both;
+    text-align: center;
+    padding: 20px;
+    background-color: #E6F0FA;
+    border-top: 2px solid #0057A0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#footer img {
+    margin: 0 5px;
+    border: none;
+}
+
+body {
+    background-color: #f4f9ff; /* a very light blueish white */
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* page title heading style */
+h2.page-title {
+    background-color: #043b68; /* NCS Blue */
+    color: white;
+    padding: 15px 20px;
+    margin: 0 -20px 20px -20px; /* extend background full width of content div */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-radius: 10px 10px 0 0;
+}
+
+div.page-wraper {
+    margin-left:220px; padding: 20px;
+}
+
+/* Unordered list in Home page content */
+#homePage ul {
+    background-color: #E6F0FA;
+    padding: 20px 30px;
+    border-left: 4px solid #0057A0;
+    border-radius: 8px;
+    list-style: none; /* Remove default bullets */
+    margin-bottom: 20px;
+}
+
+#homePage li {
+    position: relative;
+    padding-left: 25px; /* Space for the star */
+    margin-bottom: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#homePage li::before {
+    content: "\1F31F";
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+/* Home page heading style */
+#schedule {
+    margin-left: 220px; /* same as #links width + some padding */
+    padding: 20px;
+}
+
+#video-section {
+    text-align: center;
+    background-color: #f4f4f4;
+    border: 2px solid #ccc;
+    margin-right: 2em;
+    margin-top: 2em;
+    margin-bottom: 2em;
+    width: 80%;
+}
+
+iframe {
+    border: none;
+    width: 560px;
+    height: 315px;
+    max-width: 100%;
+}
+
+.video-caption {
+    margin-top: 1em;
+    font-size: 1em;
+    color: #333;
+}

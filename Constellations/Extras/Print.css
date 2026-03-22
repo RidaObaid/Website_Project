@@ -1,0 +1,34 @@
+/* print.css */
+
+/* Hide everything initially */
+body * {
+	display: none !important;
+  }
+  
+  /* Show only the table and its contents */
+  #schedule table,
+  #schedule table *,
+  #schedule caption,
+  #schedule h2 {
+	display: table !important;
+  }
+  
+  #schedule caption {
+	display: table-caption !important;
+  }
+  
+  #schedule h2 {
+	display: block !important;
+	text-align: center;
+	margin-bottom: 1em;
+  }
+  
+  /* Optional: make sure it prints neatly */
+  #schedule {
+	display: block !important;
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+  }
+  

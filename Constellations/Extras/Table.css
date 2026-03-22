@@ -1,0 +1,53 @@
+/* General Table Styling */
+table {
+	width: 90%;
+	margin: 20px auto;
+	border-collapse: collapse;
+	text-align: center;
+	font-family: Arial, sans-serif;
+	background-color: #f5faff;
+	box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+caption {
+	font-size: 1.5em;
+	margin-bottom: 10px;
+	font-weight: bold;
+	color: #003366;
+}
+
+th, td {
+	border: 1px solid #ccc;
+	padding: 12px;
+}
+
+th {
+	background-color: #003366;
+	color: white;
+}
+
+tbody tr:nth-child(even) {
+	background-color: #e0f0ff;
+}
+
+tbody tr:nth-child(odd) {
+	background-color: #ffffff;
+}
+
+/* Highlight special rows or cells */
+td[colspan] {
+	background-color: #d6eaff;
+	font-style: italic;
+}
+
+td[rowspan] {
+	background-color: #cfe8f1;
+	font-weight: bold;
+}
+
+/* Responsive tweak */
+@media screen and (max-width: 768px) {
+	table {
+		font-size: 0.9em;
+	}
+}
